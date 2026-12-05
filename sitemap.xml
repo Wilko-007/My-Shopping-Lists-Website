@@ -1,9 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://myshoppinglistsapp.com/</loc></url>
-  <url><loc>https://myshoppinglistsapp.com/privacy.html</loc></url>
-  <url><loc>https://myshoppinglistsapp.com/terms.html</loc></url>
-  <url><loc>https://myshoppinglistsapp.com/support.html</loc></url>
-  <url><loc>https://myshoppinglistsapp.com/sync-guide.html</loc></url>
-  <url><loc>https://myshoppinglistsapp.com/christmas-gift-budget.html</loc><lastmod>2026-11-15</lastmod></url>
+  <url><loc>https://myshoppinglistsapp.com/privacy</loc></url>
+  <url><loc>https://myshoppinglistsapp.com/terms</loc></url>
+  <url><loc>https://myshoppinglistsapp.com/support</loc></url>
+  <url><loc>https://myshoppinglistsapp.com/sync-guide</loc></url>
+  <url><loc>https://myshoppinglistsapp.com/christmas-gift-budget</loc><lastmod>2026-11-15</lastmod></url>
+  <url><loc>https://myshoppinglistsapp.com/weekly-grocery-list</loc></url>
+  <url><loc>https://myshoppinglistsapp.com/weekly-grocery-list</loc></url>
 </urlset>
