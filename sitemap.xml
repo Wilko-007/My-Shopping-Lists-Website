@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
   <url><loc>https://myshoppinglistsapp.com/</loc></url>
   <url><loc>https://myshoppinglistsapp.com/privacy</loc></url>
   <url><loc>https://myshoppinglistsapp.com/terms</loc></url>
@@ -8,4 +8,40 @@
   <url><loc>https://myshoppinglistsapp.com/christmas-gift-budget</loc><lastmod>2026-11-15</lastmod></url>
   <url><loc>https://myshoppinglistsapp.com/weekly-grocery-list</loc></url>
   <url><loc>https://myshoppinglistsapp.com/weekly-grocery-list</loc></url>
+  <url>
+    <loc>https://myshoppinglistsapp.com/watch/wedding-gift-list</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/9OWRcXZEWEc/mqdefault.jpg</video:thumbnail_loc>
+      <video:title>Wedding gift list sync</video:title>
+      <video:description>Watch how to create and share a wedding gift list with My Shopping Lists, so guests can keep track of what’s already been bought.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/9OWRcXZEWEc</video:player_loc>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://myshoppinglistsapp.com/watch/christmas-gift-tracking</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/icVq8qqdOzg/mqdefault.jpg</video:thumbnail_loc>
+      <video:title>Christmas gift tracking</video:title>
+      <video:description>See how to organise Christmas gifts and keep track of what you’ve bought with My Shopping Lists.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/icVq8qqdOzg</video:player_loc>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://myshoppinglistsapp.com/watch/shift-worker-shopping-list</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/Y_ELbmxKWzE/mqdefault.jpg</video:thumbnail_loc>
+      <video:title>Shared shopping lists for shift workers</video:title>
+      <video:description>See how shift workers can share a shopping list and keep it up to date across phones.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/Y_ELbmxKWzE</video:player_loc>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://myshoppinglistsapp.com/watch/barcode-scanning</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/gp_Xc0eUUVU/mqdefault.jpg</video:thumbnail_loc>
+      <video:title>Barcode scanning for shopping lists</video:title>
+      <video:description>See how to scan a product barcode to add an item to your shopping list.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/gp_Xc0eUUVU</video:player_loc>
+    </video:video>
+  </url>
 </urlset>
