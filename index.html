@@ -223,6 +223,14 @@
   .premium-home .hero-copy .aussie-badge { display:flex; width:fit-content; }
   .premium-home .hero-photo { align-self:start; margin-top:calc(39px + 1.23rem + 46.16px + clamp(.25rem,.65vw,.55rem)); }
 }
+.premium-home {
+  --tile-off-white:#fcfcf8;
+}
+.premium-home :is(.home-highlights a,.feature:not(.xmas),.tier,.sync-card,.video-card,.faq-list details),
+.premium-home #who-its-for li {
+  background:var(--tile-off-white);
+}
+.premium-home .home-highlights a:hover { background:#f5f5ee; }
 </style>
 </head>
 <body class="premium-home">
