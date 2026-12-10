@@ -62,14 +62,19 @@
 }
 .premium-home .home-highlights { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:16px; margin-bottom:32px; }
 .premium-home .home-highlights a { display:block; border:1px solid #cbb684; border-radius:16px; padding:24px 14px; text-align:center; color:#123c2e; text-decoration:none; font:700 clamp(1.15rem,2.2vw,1.75rem) Georgia,serif; }
-.premium-home .home-highlights a:hover { background:#f2ead7; text-decoration:underline; }
+.premium-home .home-highlights a { position:relative; padding:24px 38px 24px 22px; text-align:left; background:#fffdf8; }
+.premium-home .home-highlights a:hover { background:#f1ebdd; }
+.premium-home .home-highlights a:focus-visible { outline:3px solid #176346; outline-offset:3px; }
+.premium-home .home-highlights a::after { content:"→"; position:absolute; right:17px; top:24px; font-family:system-ui,sans-serif; font-size:1rem; }
+.premium-home .home-highlights a span { display:block; margin-top:8px; color:#46594e; font:400 .9rem/1.5 system-ui,sans-serif; }
 .premium-home .feature,.premium-home .tier { background:#fffdf8; border:1px solid #e2d8c2; box-shadow:none; }
 .premium-home .update-notice { background:#f1ead9; border:1px solid #ded0af; border-radius:12px; color:#123c2e; padding:12px 20px; margin:0 0 24px; }
 .premium-home .update-notice a { font-weight:700; }
 @media(max-width:760px) {
   .premium-home .hero-layout { grid-template-columns:minmax(0,1fr); min-height:0; }
   .premium-home .home-highlights { grid-template-columns:minmax(0,1fr); gap:10px; }
-  .premium-home .home-highlights a { padding:16px; }
+  .premium-home .home-highlights a { padding:16px 38px 16px 16px; }
+  .premium-home .home-highlights a::after { top:16px; }
 }
 </style>
 </head>
@@ -98,9 +103,9 @@
  </figure>
 </div></section>
 <nav class="wrap home-highlights" aria-label="Explore app features">
- <a href="#shared-lists">Share the weekly shop</a>
- <a href="#shopping-alerts">Send a Shopping Alert</a>
- <a href="#reserve-gifts">Reserve wedding gifts</a>
+ <a href="#shared-lists">Share the weekly shop<span>Add groceries from your own phones and see what’s already in the trolley.</span></a>
+ <a href="#shopping-alerts">Send a Shopping Alert<span>Let people on your shared list who opted in know you’re heading to the shops.</span></a>
+ <a href="#reserve-gifts">Reserve wedding gifts<span>Guests can claim a gift privately and avoid buying duplicates.</span></a>
 </nav>
 <section class="ribbon" aria-label="What you can organise"><div class="wrap ribbon-items"><span>🛒 Grocery lists</span><span>🎂 Gifts &amp; budgets</span><span>💳 Gift cards</span><span>✓ To-do lists</span><span>✨ Premium: no ads</span></div></section>
 <section class="wrap app-banner-section" aria-label="My Shopping Lists app features">
