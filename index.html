@@ -112,6 +112,22 @@
   color:#123c2e;
 }
 .premium-home #premium .tier li::before { color:#10ac6a; }
+.premium-home .release-panel {
+  margin-top:24px;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  align-items:start;
+  gap:14px clamp(26px,5vw,60px);
+}
+.premium-home .release-panel header,
+.premium-home .release-panel-link { grid-column:1 / -1; }
+.premium-home .release-panel header :is(h3,.eyebrow),
+.premium-home .release-panel > div > :first-child { margin-top:0; }
+.premium-home .release-panel header h3,
+.premium-home .release-panel > div > :last-child,
+.premium-home .release-panel-link { margin-bottom:0; }
+@media(max-width:680px) {
+  .premium-home .release-panel { grid-template-columns:minmax(0,1fr); }
+}
 </style>
 </head>
 <body class="premium-home">
@@ -262,16 +278,23 @@
 <article class="feature f-blue"><div class="emoji" aria-hidden="true">🔄</div><h3>Shared gift lists refresh while open</h3><p>If a live update is missed, the open shared gift list refreshes so guests can see the latest changes.</p></article>
 <article class="feature f-yellow"><div class="emoji" aria-hidden="true">✅</div><h3>More help and an easier-to-reach Done button</h3><p>Find more guidance in Help &amp; How To, and reach Done more easily when you’re finished editing.</p></article>
 </div>
-<div class="sync-card" style="margin-top:24px"><div>
-<h3>New customisation and editing features</h3>
+<div class="sync-card release-panel">
+<header><h3>New customisation and editing features</h3></header>
+<div>
 <p><strong>iPhone TestFlight 1.0 (17)</strong> introduces full-colour photo wallpaper. It also includes Save and Cancel at the top of the shopping tile customisation window and scrolling fields for longer shopping and gift item names.</p>
+</div><div>
 <p><strong>Android 2.3.1</strong> includes photo wallpaper, shopping tile controls at the top of the window and scrolling item fields. Shopping action labels can wrap on narrow screens such as the Galaxy A05s. Availability depends on the Google Play rollout.</p>
-<p><a href="#how-to">See how to use the new features</a></p>
-</div></div>
-<div class="sync-card" style="margin-top:24px"><div><p class="eyebrow">PREMIUM · PURCHASES</p><h3>How Premium purchases work</h3>
+</div>
+<p class="release-panel-link"><a href="#how-to">See how to use the new features</a></p>
+</div>
+<div class="sync-card release-panel">
+<header><p class="eyebrow">PREMIUM · PURCHASES</p><h3>How Premium purchases work</h3></header>
+<div>
 <p>Upgrade to Premium through Google Play inside the app; RevenueCat checks the purchase and enables Premium. Premium removes ads and the 15-item-per-list limit, and lets you share your own lists.</p>
 <p>Premium is a one-time Google Play purchase (A$5.99 in Australia) tied to your Google account. We have not changed how you pay.</p>
-<p><strong>Already purchased Premium?</strong> You should not need to buy it again just because the app updates. Open the app normally using the Google Play account associated with the purchase. If Premium does not appear, use the in-app Restore Purchases option where available or <a href="mailto:wilkoenterprises@outlook.com?subject=My%20Shopping%20Lists%20Premium%20Help">contact support</a> before purchasing again. Purchase and restore behaviour is subject to Google Play and RevenueCat verification.</p>
+<p><strong>Already purchased Premium?</strong> You should not need to buy it again just because the app updates. Open the app normally using the Google Play account associated with the purchase.</p>
+</div><div>
+<p>If Premium does not appear, use the in-app Restore Purchases option where available or <a href="mailto:wilkoenterprises@outlook.com?subject=My%20Shopping%20Lists%20Premium%20Help">contact support</a> before purchasing again. Purchase and restore behaviour is subject to Google Play and RevenueCat verification.</p>
 <p><strong>Shared lists and Premium:</strong> the first time you share a list, the app confirms your Premium purchase. If it can’t, tap Restore Purchases and try again. People who join your lists do not need Premium.</p>
 </div></div>
 </section>
