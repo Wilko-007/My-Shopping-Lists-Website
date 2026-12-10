@@ -20,7 +20,18 @@
 .premium-home .nav-shell { position:relative; background:#faf6ed; border-bottom:1px solid #d4bf92; box-shadow:none; }
 .premium-home .home-nav { flex-wrap:wrap; column-gap:20px; }
 .premium-home .nav-links { flex-wrap:wrap; gap:8px 16px; }
-.premium-home .hero,.premium-home .ribbon { background:#faf6ed; }
+.premium-home :is(.hero,.ribbon,.audience-section,.showcase,.faq-section,.founder-section,.download-section,.footer,.sync-card) {
+  background:var(--off);
+}
+.premium-home :is(.audience-section,.showcase,.faq-section,.founder-section,.download-section,.footer) {
+  border-top:1px solid #e2d8c2;
+}
+.premium-home :is(.audience-section,.showcase)::before { display:none; }
+.premium-home .footer,
+.premium-home .footer .brand,
+.premium-home .footer p,
+.premium-home .footer a:not(.brand) { color:var(--forest); }
+.premium-home .sync-card { border:1px solid #e2d8c2; }
 .premium-home .hero::before,.premium-home .hero::after,.premium-home .hero-bg { display:none; }
 .premium-home .hero-layout { gap:clamp(24px,5vw,76px); padding-block:clamp(42px,6vw,84px); }
 .premium-home .hero h1 { font-size:clamp(2.8rem,6vw,5.6rem); letter-spacing:-.06em; line-height:1; }
