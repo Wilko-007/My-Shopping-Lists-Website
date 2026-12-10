@@ -50,7 +50,7 @@
 .premium-home .footer a:not(.brand) { color:var(--forest); }
 .premium-home .sync-card { border:1px solid #e2d8c2; }
 .premium-home .hero::before,.premium-home .hero::after,.premium-home .hero-bg { display:none; }
-.premium-home .hero-layout { gap:clamp(24px,5vw,76px); padding-block:clamp(42px,6vw,84px); }
+.premium-home .hero-layout { grid-template-columns:minmax(0,.88fr) minmax(0,1.12fr); gap:clamp(22px,3vw,44px); padding-block:clamp(42px,6vw,84px); }
 .premium-home .hero h1 { font-size:clamp(2.8rem,6vw,5.6rem); letter-spacing:-.06em; line-height:1; }
 .premium-home .hero h1 em { color:inherit; }
 .premium-home .hero-ctas { gap:14px; }
@@ -62,6 +62,8 @@
   display:block;
   margin:0;
   min-width:0;
+  width:100%;
+  max-width:none;
   aspect-ratio:616 / 448;
   overflow:hidden;
   background:#dce6d6;
