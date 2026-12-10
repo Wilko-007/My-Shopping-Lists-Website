@@ -195,6 +195,25 @@
 @media(max-width:790px) {
   .premium-home #guides [data-guide-tiles] { grid-template-columns:minmax(0,270px); }
 }
+.premium-home :is(.home-highlights a,.audience-card,.feature:not(.xmas),.tier,.sync-card) {
+  background:#fffdf7;
+}
+.premium-home .home-highlights a:hover { background:#f6efdf; }
+.premium-home #guides [data-guide-tiles] .xmas {
+  display:block;
+  padding:14px 17px 64px;
+}
+.premium-home #guides .xmas h3 { font-size:1.05rem; line-height:1.2; }
+.premium-home #guides .xmas p { font-size:.85rem; line-height:1.4; }
+.premium-home #guides .xmas .text-link { display:inline-block; font-size:.83rem; }
+.premium-home #guides .snow-tree {
+  position:absolute;
+  right:5px;
+  bottom:5px;
+  left:auto;
+  width:103px;
+  transform:none;
+}
 </style>
 </head>
 <body class="premium-home">
