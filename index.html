@@ -144,7 +144,10 @@
   overflow:hidden;
   background:#e8c8bf;
   padding-top:15px;
-  padding-bottom:70px;
+  padding-bottom:8px;
+  display:flex;
+  flex-direction:column;
+  justify-content:flex-start;
 }
 .premium-home #guides .xmas > :is(h3,p,a) { position:relative; z-index:2; }
 .premium-home #guides .xmas h3 { margin:0 0 7px; }
@@ -162,13 +165,13 @@
   animation:guide-snowfall 7s linear infinite;
 }
 .premium-home #guides .snow-tree {
-  position:absolute;
+  position:relative;
   z-index:1;
-  bottom:5px;
-  left:50%;
-  transform:translateX(-50%);
+  align-self:center;
+  flex:none;
+  margin-top:auto;
   width:124px;
-  height:60px;
+  height:49px;
   display:grid;
   place-items:center;
   font-size:2.5rem;
