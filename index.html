@@ -240,6 +240,16 @@
 .premium-home .home-highlights a:hover { background:#f5f5ee; }
 .premium-home .ribbon,.premium-home .ribbon-items span { color:#123c2e; }
 </style>
+<style>
+.calendar-news {display:grid;grid-template-columns:1fr min(40%,390px);align-items:center;gap:5%;padding-block:36px}
+.calendar-news .section-heading {margin:0}
+.calendar-news .section-heading a {color:var(--forest);text-decoration:underline;font-weight:700}
+.calendar-news img {display:block;width:100%;height:auto;border-radius:20px}
+@media(max-width:720px){
+  .calendar-news {grid-template-columns:1fr;gap:22px;text-align:center}
+  .calendar-news > a {width:min(100%,390px);margin:auto}
+}
+</style>
 </head>
 <body class="premium-home">
 <a class="skip" href="#main">Skip to content</a>
@@ -275,6 +285,16 @@
  <a href="#download" aria-label="Choose where to download My Shopping Lists: App Store or Google Play">
   <img src="my-shopping-lists-industries.svg" alt="My Shopping Lists by Wilko Industries on the App Store and Google Play. Scan barcodes, organise shopping by aisle, share lists, send shopping alerts, reserve gifts and track budgets." width="2400" height="1224" loading="lazy" decoding="async">
  </a>
+</section>
+<section class="wrap calendar-news" aria-labelledby="calendar-title">
+  <div class="section-heading">
+    <p class="eyebrow">COMING SOON</p>
+    <h2 id="calendar-title">A shared calendar for <span>My Shopping Lists</span></h2>
+    <p>Keep track of work shifts, birthdays and family plans together. We’ll announce the release here and on <a href="https://www.facebook.com/profile.php?id=61595582136206">Facebook</a> and <a href="https://www.instagram.com/wilkoenterprises/">Instagram</a>.</p>
+  </div>
+  <a href="shared-calendar.webp" aria-label="View the full-size shared calendar announcement">
+    <img src="shared-calendar.webp" width="1080" height="1350" loading="lazy" decoding="async" alt="Shared calendar coming soon to My Shopping Lists. Download the app on the App Store or Google Play.">
+  </a>
 </section>
 <section class="audience-section" id="who-its-for" aria-labelledby="audience-title">
  <div class="wrap">
