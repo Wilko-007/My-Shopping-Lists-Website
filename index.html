@@ -26,11 +26,11 @@
 }
 .premium-home .home-nav > .brand { white-space:normal; gap:12px; }
 .premium-home .home-nav > .brand img { width:clamp(62px,8vw,96px); height:auto; flex:none; }
-.premium-home .home-nav > .brand span { font-size:clamp(1.6rem,4vw,3.1rem); line-height:1.05; }
+.premium-home .home-nav > .brand span { font-size:clamp(1.75rem,4.65vw,3.65rem); line-height:1.05; }
 .premium-home .home-nav-actions { grid-column:2; grid-row:1; justify-self:end; display:flex; align-items:center; gap:16px; }
 .premium-home .publisher-brand { flex:none; }
 .premium-home .publisher-brand img { width:clamp(36px,5vw,52px); height:auto; }
-.premium-home .nav-links { grid-column:1 / -1; grid-row:2; justify-content:center; flex-wrap:wrap; gap:8px 18px; }
+.premium-home .nav-links { grid-column:1 / -1; grid-row:2; justify-content:center; flex-wrap:wrap; gap:8px clamp(20px,2.6vw,36px); }
 @media(max-width:560px) {
   .premium-home .home-nav { gap:12px 10px; }
   .premium-home .home-nav-actions .button { display:none; }
@@ -288,7 +288,7 @@
 </nav></header>
 <main id="main">
 <section class="hero" id="top"><div class="hero-bg"></div><div class="wrap hero-layout">
- <div class="hero-copy"><p class="aussie-badge"><span aria-hidden="true">🇦🇺</span> Made in Australia. For shoppers everywhere.</p><p class="eyebrow"><span class="spark">✦</span> SHOPPING LISTS FOR IPHONE AND ANDROID</p><h1>One list.<br><em>Everyone in sync.</em></h1><p class="lead">Make grocery lists by store, scan barcodes and track gift budgets. Share with Premium so your family can add items or tick them off from their own phones. Plan shifts, appointments and family events together with a <a href="#calendar-title">shared calendar</a>.</p>
+ <div class="hero-copy"><p class="aussie-badge"><span aria-hidden="true">🇦🇺</span> Made in Australia. For busy families everywhere.</p><p class="eyebrow"><span class="spark">✦</span> SHOPPING LISTS FOR IPHONE AND ANDROID</p><h1>One list.<br><em>Everyone in sync.</em></h1><p class="lead">Make grocery lists by store, scan barcodes and track gift budgets. Share with Premium so your family can add items or tick them off from their own phones. Plan shifts, appointments and family events together with a <a href="#calendar-title">shared calendar</a>.</p>
  <div class="hero-ctas"><a class="google-play-badge" href="https://play.google.com/store/apps/details?id=com.wilko.myshoppinglists" target="_blank" rel="noopener noreferrer"><img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" alt="Get it on Google Play" width="646" height="250"></a><a class="app-store-badge" href="https://apps.apple.com/au/app/my-shopping-lists/id6838605319" target="_blank" rel="noopener noreferrer"><img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" alt="Download on the App Store" width="168" height="56"></a></div>
  <div class="hero-facts"><span>✓ Free download on iPhone and Android</span><span>✓ Optional Lifetime Premium</span><span>✓ One Premium upgrade to start sharing</span></div></div>
  <div class="hero-media">
@@ -321,6 +321,15 @@
   <img src="my-shopping-lists-calendar-banner.svg" alt="My Shopping Lists on the App Store and Google Play. Plan with My Calendar, scan barcodes, shop by aisle, add item photos, share lists, send shopping alerts, reserve gifts and track budgets." width="1702" height="630" loading="lazy" decoding="async">
  </a>
 </section>
+<section class="section wrap" id="features"><div class="section-heading center"><p class="eyebrow">ONE APP, SO MANY WAYS TO PLAN</p><h2>Keep everyday plans <span>in one place.</span></h2><p>Use the same app for groceries this week, a birthday next month and the jobs you need to get done today.</p></div>
+<div class="feature-grid">
+ <article class="feature f-green"><div class="emoji">🛒</div><h3>Keep a list for each store</h3><p>Add stores from your own country, create shopping lists for each one, and scan supported product barcodes from Australia and overseas to add items faster.</p></article>
+ <article class="feature f-pink"><div class="emoji">🎁</div><h3>Plan gifts within your budget</h3><p>Plan Christmas and birthday gifts by person, record purchases and keep an eye on what’s left to spend.</p></article>
+ <article class="feature f-yellow"><div class="emoji">💳</div><h3>Know your gift-card balance</h3><p>Keep gift-card details together and track remaining balances as you use them.</p></article>
+ <article class="feature f-blue"><div class="emoji">☑️</div><h3>Keep track of chores and errands</h3><p>Organise chores, work, holidays and projects with checkable to-do lists and flexible activities.</p></article>
+ <article class="feature f-lilac"><div class="emoji">🎨</div><h3>Spot the right list quickly</h3><p>Personalise lists with colours, icons and photos. Choose your preferred currency display.</p></article>
+ <article class="feature f-mint"><div class="emoji">🤝</div><h3>Share lists with family</h3><p>With Premium, share a store, activity or to-do list with family. They join free with an 8-number code, and changes show on everyone’s phone straight away.</p></article>
+</div></section>
 <section class="wrap calendar-news" aria-labelledby="calendar-title">
   <div class="section-heading">
     <p class="eyebrow">NEW FEATURE</p>
@@ -329,6 +338,123 @@
     <p>With Lifetime Premium, create a shared calendar and send family or friends an 8-digit invite code. They can join for free.</p>
   </div>
 </section>
+<section class="section wrap sync-section" id="shared-lists"><div class="sync-card"><div><p class="eyebrow">SHARED LISTS</p><h2>Share your lists with family.<br><span>Everyone sees changes straight away.</span></h2><p><strong>Premium owners can share</strong> a store list, an activity, a to-do list, one person’s gifts from a Birthday or Christmas list, or a gift card. You get an 8-number invite code to send to your family.</p><p><strong>Joining is free.</strong> Family members tap Shared lists, then Join a shared list, and type the code — no sign-up, email or Premium needed. Everyone can add and tick items, and each item shows who added it.</p><p><strong>You stay in control.</strong> Set a group password so only people you trust can delete other people’s items. You can make a new invite code, remove people or stop sharing at any time. Your own lists stay private unless you choose to share them.</p><p class="fineprint">Changing phone? Add your email in Shared lists (optional) and sign back in on your new phone to keep your shared lists. Photos stay on the phone where they were added and are never uploaded. <a href="sync-guide">Read the step-by-step sharing guide</a>. See our <a href="privacy">Privacy Policy</a>.</p></div> <figure class="lifestyle-card sharing-photo">
+  <div class="lifestyle-photo lifestyle-home">
+   <img class="lifestyle-scene" src="planning-at-home-v4.webp" alt="Two people look at My Shopping Lists together at their kitchen table." width="600" height="800" loading="lazy" decoding="async">
+  </div>
+  <figcaption>Plan the weekly shop together</figcaption>
+ </figure></div></section>
+<section class="section wrap" id="premium" aria-labelledby="pricing-title">
+  <div class="section-heading center">
+    <p class="eyebrow">AUSTRALIAN PRICING</p>
+    <h2 id="pricing-title">Pricing for <span>iPhone and Android.</span></h2>
+  </div>
+  <div class="pricing">
+    <article class="tier">
+      <p class="tier-label">GOOGLE PLAY</p>
+      <h3>Android</h3>
+      <p><strong>Free to download</strong></p>
+      <p>Organise shopping, gifts and activities. The free version includes ads and up to 15 items per list.</p>
+      <ul>
+        <li><strong>Lifetime Premium:</strong> A$5.99 one-time upgrade</li>
+        <li>Premium removes ads and the item limit, and lets you create shared lists.</li>
+      </ul>
+      <p><a class="text-link" href="https://play.google.com/store/apps/details?id=com.wilko.myshoppinglists" target="_blank" rel="noopener noreferrer">Get it on Google Play</a></p>
+    </article>
+    <article class="tier tier-featured">
+      <p class="tier-label">APPLE APP STORE</p>
+      <h3>iPhone</h3>
+      <p><strong>Free to download</strong></p>
+      <p>Organise shopping, gifts and activities with up to 15 items per list.</p>
+      <ul>
+        <li><strong>Lifetime Premium:</strong> A$5.99 optional in-app upgrade</li>
+        <li>Premium removes the ad banner and item limit, and lets you create and sync shared lists.</li>
+      </ul>
+      <p><a class="text-link" href="https://apps.apple.com/au/app/my-shopping-lists/id6838605319" target="_blank" rel="noopener noreferrer">View on the App Store</a></p>
+    </article>
+  </div>
+  <p class="center small-note"><strong>Same price on iPhone and Android.</strong> Lifetime Premium costs A$5.99 in Australia as a one-time purchase. There are no subscriptions or recurring payments. Family and friends who have the app can join your shared lists without buying Premium. Prices may vary by country.</p>
+</section>
+<section class="section wrap video-section" id="watch" aria-labelledby="video-title">
+ <div class="section-heading center">
+  <p class="eyebrow">WATCH THE VIDEOS</p>
+  <h2 id="video-title">Meet <span>My Shopping Lists.</span></h2>
+  <p>Take a quick look, then download the app to get started.</p>
+ </div>
+ <div class="video-grid">
+  <figure class="video-card">
+   <div class="video-player">
+    <iframe src="https://www.youtube-nocookie.com/embed/9OWRcXZEWEc" title="Share a wedding gift list with My Shopping Lists" width="360" height="640" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>
+   </div>
+   <figcaption><a class="text-link" href="/watch/wedding-gift-list">Watch: Wedding gift list sync</a></figcaption>
+  </figure>
+  <figure class="video-card">
+   <div class="video-player">
+    <iframe src="https://www.youtube-nocookie.com/embed/icVq8qqdOzg" title="My Shopping Lists — short video 1" width="360" height="640" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>
+   </div>
+   <figcaption><a class="text-link" href="/watch/christmas-gift-tracking">Watch: Christmas gift tracking</a></figcaption>
+  </figure>
+  <figure class="video-card">
+   <div class="video-player">
+    <iframe src="https://www.youtube-nocookie.com/embed/Y_ELbmxKWzE" title="My Shopping Lists — short video 2" width="360" height="640" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>
+   </div>
+   <figcaption><a class="text-link" href="/watch/shift-worker-shopping-list">Watch: Shared shopping lists for shift workers</a></figcaption>
+  </figure>
+  <figure class="video-card">
+   <div class="video-player">
+    <iframe src="https://www.youtube-nocookie.com/embed/gp_Xc0eUUVU" title="My Shopping Lists — short video 3" width="360" height="640" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>
+   </div>
+   <figcaption><a class="text-link" href="/watch/barcode-scanning">Watch: Barcode scanning for shopping lists</a></figcaption>
+  </figure>
+  <figure class="video-card">
+   <div class="video-player">
+    <iframe src="https://www.youtube-nocookie.com/embed/tbTLKUk8yAY" title="My Shopping Lists app overview" width="360" height="640" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>
+   </div>
+   <figcaption><a class="text-link" href="https://youtube.com/shorts/tbTLKUk8yAY?feature=share">Watch: My Shopping Lists app overview</a></figcaption>
+  </figure>
+  <figure class="video-card">
+   <div class="video-player">
+    <iframe src="https://www.youtube-nocookie.com/embed/mgmeGQDOYH0" title="My Shopping Lists 15-second App Store advert" width="360" height="640" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>
+   </div>
+   <figcaption><a class="text-link" href="https://youtube.com/shorts/mgmeGQDOYH0">Watch: My Shopping Lists in 15 seconds</a></figcaption>
+  </figure>
+ </div>
+</section>
+<section id="suggestions" class="section wrap" aria-labelledby="suggestions-title">
+ <div class="suggestion-card">
+  <h2 id="suggestions-title">Suggest an improvement</h2>
+  <p>What would make My Shopping Lists work better for you? Your suggestion goes privately to the developer.</p>
+  <form id="suggestion-form">
+   <label for="suggestion-message">Your suggestion</label>
+   <textarea id="suggestion-message" name="suggestion" rows="5" maxlength="2000" required aria-describedby="suggestion-help"></textarea>
+   <p id="suggestion-help">Up to 2,000 characters. Share your idea without personal details.</p>
+   <button class="button" type="submit" disabled>Send suggestion</button>
+   <p id="suggestion-status" role="status"></p>
+   <noscript><p>Enable JavaScript to send a suggestion.</p></noscript>
+  </form>
+ </div>
+</section>
+<section class="section faq-section" id="faq"><div class="wrap faq-layout"><div class="section-heading"><p class="eyebrow">GOOD TO KNOW</p><h2>Questions?<br><span>We've got answers.</span></h2><p>Need a hand? Reach us at <a href="mailto:wilkoindustries@outlook.com">wilkoindustries@outlook.com</a>.</p></div><div class="faq-list">
+ <details><summary>Is My Shopping Lists only for Australia?</summary><p>No. It is independently developed in Australia but designed for shoppers internationally. You can add shops from your own country and scan supported product barcodes from Australia and overseas. Product matches depend on available barcode data, and app availability may vary by country.</p></details>
+ <details><summary>Is there an iPhone version?</summary><p>Yes. Download My Shopping Lists for iPhone from the <a href="https://apps.apple.com/au/app/my-shopping-lists/id6838605319" target="_blank" rel="noopener noreferrer">App Store</a>. The Android version is available on <a href="https://play.google.com/store/apps/details?id=com.wilko.myshoppinglists" target="_blank" rel="noopener noreferrer">Google Play</a>.</p></details>
+ <details><summary>Is My Shopping Lists free?</summary><p>It’s free to download on iPhone and Android. In Australia, the optional Lifetime Premium upgrade is a one-time A$5.99 purchase on either platform. <a href="#premium">See pricing for iPhone and Android.</a></p></details>
+ <details><summary>How do I share a list?</summary><p>With Premium, open a store, activity or to-do list and tap Share, then Share this list. Send the 8-number invite code to the people you want. Only people with the code can join, and you can make a new code, remove people or stop sharing at any time.</p></details>
+ <details><summary>Will my family members need to buy Premium to join my shared lists?</summary><p>No. Only one phone needs Premium to create and share lists. Anyone can join a shared list for free with the invite code. Everyone in the list can add and tick items; deleting other people’s items needs the group password, if the owner set one. Joining does not give members Premium for their own lists.</p></details>
+ <details><summary>Can I use my own photo as wallpaper?</summary><p>Yes. In builds with photo wallpaper, go to <strong>Settings → Background Colour → Choose wallpaper photo</strong>. Choose <strong>Remove wallpaper</strong> to bring back your selected colour. The wallpaper stays on that device.</p></details>
+ <details><summary>Where are Save and Cancel when I customise a shopping tile?</summary><p>In the latest builds, both buttons are at the top of <strong>Rename &amp; Customise List</strong> and stay visible while you scroll through colours, icons and photos.</p></details>
+ <details><summary>Can I see a long item name while typing?</summary><p>Yes. In the latest builds, shopping and gift item name fields wrap and scroll so you can review and edit longer entries.</p></details>
+ <details><summary>Do item photos sync between devices?</summary><p>No. Photos for items, list tiles and gift-list people stay on the phone where they were added, including in shared lists. Budgets also stay on each phone.</p></details>
+ <details><summary>What happens if I change phone?</summary><p>If you share your own lists, add your email first: tap Shared lists, then Add my email. On your new phone, tap Shared lists, then Moved from another phone? Sign in with email, and your shared lists come back. Use Restore Purchases to get Premium back. If you only joined other people’s lists, just join again with the invite code.</p></details>
+ <details><summary>Where can I get help?</summary><p>Open Settings → Help &amp; How To in the app, or email <a href="mailto:wilkoindustries@outlook.com">wilkoindustries@outlook.com</a>.</p></details>
+ </div></div></section>
+<section class="section showcase" id="screenshots"><div class="wrap"><div class="section-heading"><p class="eyebrow">TAKE A LOOK INSIDE</p><h2>See what you can <span>keep track of.</span></h2><p>Explore real screens for store lists, gift budgets, gift-card balances, to-dos and shared lists.</p></div><div class="phone-strip">
+ <figure class="phone"><img loading="lazy" src="grocery.webp" alt="Grocery shopping screen showing individual store lists"><figcaption>Shopping lists</figcaption></figure>
+ <figure class="phone"><img loading="lazy" src="budgets.webp" alt="Birthday budgets with spending and remaining amounts"><figcaption>Gift budgets</figcaption></figure>
+ <figure class="phone"><img loading="lazy" src="giftcards.webp" alt="Gift card balance tracking screen"><figcaption>Gift cards</figcaption></figure>
+ <figure class="phone"><img loading="lazy" src="todo.webp" alt="To-do list management screen"><figcaption>To-dos</figcaption></figure>
+ <figure class="phone"><img loading="lazy" src="guide/shared-lists-screen.webp" alt="Shared lists screen showing store lists shared with family and a Join a shared list button"><figcaption>Shared lists</figcaption></figure>
+ <figure class="phone"><img loading="lazy" src="guide/invite-code-shared.webp" alt="Invite code screen after sharing a list, with options to send the code and set a group password"><figcaption>Invite your family</figcaption></figure>
+ </div></div></section>
 <section class="audience-section" id="who-its-for" aria-labelledby="audience-title">
  <div class="wrap">
   <div class="section-heading center">
@@ -342,15 +468,6 @@
   </ol>
  </div>
 </section>
-<section class="section wrap" id="features"><div class="section-heading center"><p class="eyebrow">ONE APP, SO MANY WAYS TO PLAN</p><h2>Keep everyday plans <span>in one place.</span></h2><p>Use the same app for groceries this week, a birthday next month and the jobs you need to get done today.</p></div>
-<div class="feature-grid">
- <article class="feature f-green"><div class="emoji">🛒</div><h3>Keep a list for each store</h3><p>Add stores from your own country, create shopping lists for each one, and scan supported product barcodes from Australia and overseas to add items faster.</p></article>
- <article class="feature f-pink"><div class="emoji">🎁</div><h3>Plan gifts within your budget</h3><p>Plan Christmas and birthday gifts by person, record purchases and keep an eye on what’s left to spend.</p></article>
- <article class="feature f-yellow"><div class="emoji">💳</div><h3>Know your gift-card balance</h3><p>Keep gift-card details together and track remaining balances as you use them.</p></article>
- <article class="feature f-blue"><div class="emoji">☑️</div><h3>Keep track of chores and errands</h3><p>Organise chores, work, holidays and projects with checkable to-do lists and flexible activities.</p></article>
- <article class="feature f-lilac"><div class="emoji">🎨</div><h3>Spot the right list quickly</h3><p>Personalise lists with colours, icons and photos. Choose your preferred currency display.</p></article>
- <article class="feature f-mint"><div class="emoji">🤝</div><h3>Share lists with family</h3><p>With Premium, share a store, activity or to-do list with family. They join free with an 8-number code, and changes show on everyone’s phone straight away.</p></article>
-</div></section>
 <section class="section wrap" id="how-to" aria-labelledby="how-to-title">
   <div class="section-heading center">
     <p class="eyebrow">WHAT’S NEW</p>
@@ -417,20 +534,6 @@
     </article>
   </div>
 </section>
-<section class="section showcase" id="screenshots"><div class="wrap"><div class="section-heading"><p class="eyebrow">TAKE A LOOK INSIDE</p><h2>See what you can <span>keep track of.</span></h2><p>Explore real screens for store lists, gift budgets, gift-card balances, to-dos and shared lists.</p></div><div class="phone-strip">
- <figure class="phone"><img loading="lazy" src="grocery.webp" alt="Grocery shopping screen showing individual store lists"><figcaption>Shopping lists</figcaption></figure>
- <figure class="phone"><img loading="lazy" src="budgets.webp" alt="Birthday budgets with spending and remaining amounts"><figcaption>Gift budgets</figcaption></figure>
- <figure class="phone"><img loading="lazy" src="giftcards.webp" alt="Gift card balance tracking screen"><figcaption>Gift cards</figcaption></figure>
- <figure class="phone"><img loading="lazy" src="todo.webp" alt="To-do list management screen"><figcaption>To-dos</figcaption></figure>
- <figure class="phone"><img loading="lazy" src="guide/shared-lists-screen.webp" alt="Shared lists screen showing store lists shared with family and a Join a shared list button"><figcaption>Shared lists</figcaption></figure>
- <figure class="phone"><img loading="lazy" src="guide/invite-code-shared.webp" alt="Invite code screen after sharing a list, with options to send the code and set a group password"><figcaption>Invite your family</figcaption></figure>
- </div></div></section>
-<section class="section wrap sync-section" id="shared-lists"><div class="sync-card"><div><p class="eyebrow">SHARED LISTS</p><h2>Share your lists with family.<br><span>Everyone sees changes straight away.</span></h2><p><strong>Premium owners can share</strong> a store list, an activity, a to-do list, one person’s gifts from a Birthday or Christmas list, or a gift card. You get an 8-number invite code to send to your family.</p><p><strong>Joining is free.</strong> Family members tap Shared lists, then Join a shared list, and type the code — no sign-up, email or Premium needed. Everyone can add and tick items, and each item shows who added it.</p><p><strong>You stay in control.</strong> Set a group password so only people you trust can delete other people’s items. You can make a new invite code, remove people or stop sharing at any time. Your own lists stay private unless you choose to share them.</p><p class="fineprint">Changing phone? Add your email in Shared lists (optional) and sign back in on your new phone to keep your shared lists. Photos stay on the phone where they were added and are never uploaded. <a href="sync-guide">Read the step-by-step sharing guide</a>. See our <a href="privacy">Privacy Policy</a>.</p></div> <figure class="lifestyle-card sharing-photo">
-  <div class="lifestyle-photo lifestyle-home">
-   <img class="lifestyle-scene" src="planning-at-home-v4.webp" alt="Two people look at My Shopping Lists together at their kitchen table." width="600" height="800" loading="lazy" decoding="async">
-  </div>
-  <figcaption>Plan the weekly shop together</figcaption>
- </figure></div></section>
 <section class="section wrap" id="release-225" aria-labelledby="release-title">
 <div class="section-heading">
  <p class="eyebrow">WHAT’S NEW</p>
@@ -476,96 +579,7 @@
 <p><strong>Shared lists and Premium:</strong> the first time you share a list, the app confirms your Premium purchase. If it can’t, tap Restore Purchases and try again. People who join your lists do not need Premium.</p>
 </div></div>
 </section>
-<section class="section wrap" id="premium" aria-labelledby="pricing-title">
-  <div class="section-heading center">
-    <p class="eyebrow">AUSTRALIAN PRICING</p>
-    <h2 id="pricing-title">Pricing for <span>iPhone and Android.</span></h2>
-  </div>
-  <div class="pricing">
-    <article class="tier">
-      <p class="tier-label">GOOGLE PLAY</p>
-      <h3>Android</h3>
-      <p><strong>Free to download</strong></p>
-      <p>Organise shopping, gifts and activities. The free version includes ads and up to 15 items per list.</p>
-      <ul>
-        <li><strong>Lifetime Premium:</strong> A$5.99 one-time upgrade</li>
-        <li>Premium removes ads and the item limit, and lets you create shared lists.</li>
-      </ul>
-      <p><a class="text-link" href="https://play.google.com/store/apps/details?id=com.wilko.myshoppinglists" target="_blank" rel="noopener noreferrer">Get it on Google Play</a></p>
-    </article>
-    <article class="tier tier-featured">
-      <p class="tier-label">APPLE APP STORE</p>
-      <h3>iPhone</h3>
-      <p><strong>Free to download</strong></p>
-      <p>Organise shopping, gifts and activities with up to 15 items per list.</p>
-      <ul>
-        <li><strong>Lifetime Premium:</strong> A$5.99 optional in-app upgrade</li>
-        <li>Premium removes the ad banner and item limit, and lets you create and sync shared lists.</li>
-      </ul>
-      <p><a class="text-link" href="https://apps.apple.com/au/app/my-shopping-lists/id6838605319" target="_blank" rel="noopener noreferrer">View on the App Store</a></p>
-    </article>
-  </div>
-  <p class="center small-note"><strong>Same price on iPhone and Android.</strong> Lifetime Premium costs A$5.99 in Australia as a one-time purchase. There are no subscriptions or recurring payments. Family and friends who have the app can join your shared lists without buying Premium. Prices may vary by country.</p>
-</section>
 <section class="section wrap" id="guides" aria-labelledby="guides-title"><div class="section-heading center"><p class="eyebrow">SHOPPING GUIDES</p><h2 id="guides-title">Plan the weekly shop <span>and Christmas gifts.</span></h2></div><div class="feature-grid" data-guide-tiles><article class="feature"><h3><a href="/weekly-grocery-list">Weekly grocery list for a family</a></h3><p>Use a checklist for dinners, lunchboxes and household basics, and hand the shop over between shifts.</p></article><article class="feature"><h3><a href="/shop-by-aisle">How to organise a grocery list by aisle</a></h3><p>Use a sample supermarket checklist and sort your list in the order you walk through your shop.</p></article><article class="feature xmas"><h3><a href="christmas-gift-budget" style="color:inherit">How to set a Christmas gift budget</a></h3><p>Set a budget per person, track gifts and keep surprises secret. Includes a $600 example.</p><a class="text-link" href="christmas-gift-budget">Read the guide →</a><div class="snow-tree" aria-hidden="true">🎄</div></article></div></section>
-<section class="section faq-section" id="faq"><div class="wrap faq-layout"><div class="section-heading"><p class="eyebrow">GOOD TO KNOW</p><h2>Questions?<br><span>We've got answers.</span></h2><p>Need a hand? Reach us at <a href="mailto:wilkoindustries@outlook.com">wilkoindustries@outlook.com</a>.</p></div><div class="faq-list">
- <details><summary>Is My Shopping Lists only for Australia?</summary><p>No. It is independently developed in Australia but designed for shoppers internationally. You can add shops from your own country and scan supported product barcodes from Australia and overseas. Product matches depend on available barcode data, and app availability may vary by country.</p></details>
- <details><summary>Is there an iPhone version?</summary><p>Yes. Download My Shopping Lists for iPhone from the <a href="https://apps.apple.com/au/app/my-shopping-lists/id6838605319" target="_blank" rel="noopener noreferrer">App Store</a>. The Android version is available on <a href="https://play.google.com/store/apps/details?id=com.wilko.myshoppinglists" target="_blank" rel="noopener noreferrer">Google Play</a>.</p></details>
- <details><summary>Is My Shopping Lists free?</summary><p>It’s free to download on iPhone and Android. In Australia, the optional Lifetime Premium upgrade is a one-time A$5.99 purchase on either platform. <a href="#premium">See pricing for iPhone and Android.</a></p></details>
- <details><summary>How do I share a list?</summary><p>With Premium, open a store, activity or to-do list and tap Share, then Share this list. Send the 8-number invite code to the people you want. Only people with the code can join, and you can make a new code, remove people or stop sharing at any time.</p></details>
- <details><summary>Will my family members need to buy Premium to join my shared lists?</summary><p>No. Only one phone needs Premium to create and share lists. Anyone can join a shared list for free with the invite code. Everyone in the list can add and tick items; deleting other people’s items needs the group password, if the owner set one. Joining does not give members Premium for their own lists.</p></details>
- <details><summary>Can I use my own photo as wallpaper?</summary><p>Yes. In builds with photo wallpaper, go to <strong>Settings → Background Colour → Choose wallpaper photo</strong>. Choose <strong>Remove wallpaper</strong> to bring back your selected colour. The wallpaper stays on that device.</p></details>
- <details><summary>Where are Save and Cancel when I customise a shopping tile?</summary><p>In the latest builds, both buttons are at the top of <strong>Rename &amp; Customise List</strong> and stay visible while you scroll through colours, icons and photos.</p></details>
- <details><summary>Can I see a long item name while typing?</summary><p>Yes. In the latest builds, shopping and gift item name fields wrap and scroll so you can review and edit longer entries.</p></details>
- <details><summary>Do item photos sync between devices?</summary><p>No. Photos for items, list tiles and gift-list people stay on the phone where they were added, including in shared lists. Budgets also stay on each phone.</p></details>
- <details><summary>What happens if I change phone?</summary><p>If you share your own lists, add your email first: tap Shared lists, then Add my email. On your new phone, tap Shared lists, then Moved from another phone? Sign in with email, and your shared lists come back. Use Restore Purchases to get Premium back. If you only joined other people’s lists, just join again with the invite code.</p></details>
- <details><summary>Where can I get help?</summary><p>Open Settings → Help &amp; How To in the app, or email <a href="mailto:wilkoindustries@outlook.com">wilkoindustries@outlook.com</a>.</p></details>
- </div></div></section>
-<section class="section wrap video-section" id="watch" aria-labelledby="video-title">
- <div class="section-heading center">
-  <p class="eyebrow">WATCH THE VIDEOS</p>
-  <h2 id="video-title">Meet <span>My Shopping Lists.</span></h2>
-  <p>Take a quick look, then download the app to get started.</p>
- </div>
- <div class="video-grid">
-  <figure class="video-card">
-   <div class="video-player">
-    <iframe src="https://www.youtube-nocookie.com/embed/9OWRcXZEWEc" title="Share a wedding gift list with My Shopping Lists" width="360" height="640" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>
-   </div>
-   <figcaption><a class="text-link" href="/watch/wedding-gift-list">Watch: Wedding gift list sync</a></figcaption>
-  </figure>
-  <figure class="video-card">
-   <div class="video-player">
-    <iframe src="https://www.youtube-nocookie.com/embed/icVq8qqdOzg" title="My Shopping Lists — short video 1" width="360" height="640" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>
-   </div>
-   <figcaption><a class="text-link" href="/watch/christmas-gift-tracking">Watch: Christmas gift tracking</a></figcaption>
-  </figure>
-  <figure class="video-card">
-   <div class="video-player">
-    <iframe src="https://www.youtube-nocookie.com/embed/Y_ELbmxKWzE" title="My Shopping Lists — short video 2" width="360" height="640" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>
-   </div>
-   <figcaption><a class="text-link" href="/watch/shift-worker-shopping-list">Watch: Shared shopping lists for shift workers</a></figcaption>
-  </figure>
-  <figure class="video-card">
-   <div class="video-player">
-    <iframe src="https://www.youtube-nocookie.com/embed/gp_Xc0eUUVU" title="My Shopping Lists — short video 3" width="360" height="640" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>
-   </div>
-   <figcaption><a class="text-link" href="/watch/barcode-scanning">Watch: Barcode scanning for shopping lists</a></figcaption>
-  </figure>
-  <figure class="video-card">
-   <div class="video-player">
-    <iframe src="https://www.youtube-nocookie.com/embed/tbTLKUk8yAY" title="My Shopping Lists app overview" width="360" height="640" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>
-   </div>
-   <figcaption><a class="text-link" href="https://youtube.com/shorts/tbTLKUk8yAY?feature=share">Watch: My Shopping Lists app overview</a></figcaption>
-  </figure>
-  <figure class="video-card">
-   <div class="video-player">
-    <iframe src="https://www.youtube-nocookie.com/embed/mgmeGQDOYH0" title="My Shopping Lists 15-second App Store advert" width="360" height="640" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>
-   </div>
-   <figcaption><a class="text-link" href="https://youtube.com/shorts/mgmeGQDOYH0">Watch: My Shopping Lists in 15 seconds</a></figcaption>
-  </figure>
- </div>
-</section>
 <section class="founder-section" id="our-story" aria-labelledby="founder-title">
  <div class="wrap founder-layout">
   <div class="founder-visual" aria-hidden="true"><span class="founder-sticker sticker-one">🛒 Shopping</span><span class="founder-big-icon">💚</span><span class="founder-sticker sticker-two">🎁 Gifting</span><span class="founder-sticker sticker-three">✅ Planning</span></div>
@@ -579,21 +593,6 @@
   </div>
  </div>
 </section>
-<section id="suggestions" class="section wrap" aria-labelledby="suggestions-title">
- <div class="suggestion-card">
-  <h2 id="suggestions-title">Suggest an improvement</h2>
-  <p>What would make My Shopping Lists work better for you? Your suggestion goes privately to the developer.</p>
-  <form id="suggestion-form">
-   <label for="suggestion-message">Your suggestion</label>
-   <textarea id="suggestion-message" name="suggestion" rows="5" maxlength="2000" required aria-describedby="suggestion-help"></textarea>
-   <p id="suggestion-help">Up to 2,000 characters. Share your idea without personal details.</p>
-   <button class="button" type="submit" disabled>Send suggestion</button>
-   <p id="suggestion-status" role="status"></p>
-   <noscript><p>Enable JavaScript to send a suggestion.</p></noscript>
-  </form>
- </div>
-</section>
-<script src="suggestions.js" defer></script>
 <section class="download-section" id="download"><div class="wrap download-content"><div><p class="eyebrow">READY WHEN YOU ARE</p><h2>Shopping made simple <span>♡</span></h2><p>Start with a list for your next shop. Download My Shopping Lists for iPhone or Android.</p></div><div class="download-buttons"><a class="google-play-badge" href="https://play.google.com/store/apps/details?id=com.wilko.myshoppinglists" target="_blank" rel="noopener noreferrer"><img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" alt="Get it on Google Play" width="646" height="250"></a><a class="app-store-badge" href="https://apps.apple.com/au/app/my-shopping-lists/id6838605319" target="_blank" rel="noopener noreferrer"><img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" alt="Download on the App Store" width="168" height="56"></a></div></div></section>
 </main>
 <footer class="footer"><div class="wrap footer-row"><a class="brand" href="#top"><img src="app-icon.webp" alt="" width="40" height="40"><span>My Shopping Lists</span></a><p>© <span id="year">2026</span> My Shopping Lists. Made for everyday life.</p><div class="footer-links"><a href="christmas-gift-budget">Christmas gift budget guide</a><a href="support">Support</a><a href="privacy">Privacy Policy</a><a href="delete-data">Delete your data</a><a href="terms">Terms &amp; Conditions</a><button type="button" id="analytics-preferences" aria-label="Change analytics preferences">Analytics preferences</button></div>
@@ -608,4 +607,5 @@
  </ul>
 </nav></div></footer>
 <script src="script.js" defer></script>
+<script src="suggestions.js" defer></script>
 <script src="analytics.js?v=20261114-metricool-retry" defer></script></body></html>
