@@ -2,8 +2,8 @@
 (function () {
   'use strict';
   var measurementId = 'G-M7FTCPVLHX';
-  var key = 'msl_analytics_consent_v3'; // Ask again before adding Cloudflare.
-  var previousKeys = ['msl_analytics_consent_v2', 'msl_analytics_consent_v1'];
+  var key = 'msl_analytics_consent_v4'; // Ask again before measuring App Store clicks.
+  var previousKeys = ['msl_analytics_consent_v3', 'msl_analytics_consent_v2', 'msl_analytics_consent_v1'];
   var sessionChoice = null;
   function getChoice() {
     if (sessionChoice) return sessionChoice;
@@ -121,7 +121,7 @@
     var banner = document.createElement('aside');
     banner.id = 'analytics-consent';
     banner.setAttribute('aria-label', 'Analytics preferences');
-    banner.innerHTML = '<div><strong>Help us improve My Shopping Lists</strong><p>May we use optional Google Analytics, Metricool and Cloudflare Web Analytics to understand website visits, pages viewed and Google Play clicks? You can say no and still use the site. <a href="privacy.html">Privacy Policy</a></p></div><div class="analytics-buttons"><button type="button" id="analytics-decline">No thanks</button><button type="button" id="analytics-accept">Allow analytics</button></div>';
+    banner.innerHTML = '<div><strong>Help us improve My Shopping Lists</strong><p>May we use optional Google Analytics, Metricool and Cloudflare Web Analytics to understand website visits, pages viewed and clicks on Google Play and App Store download links? You can say no and still use the site. <a href="/privacy">Privacy Policy</a></p></div><div class="analytics-buttons"><button type="button" id="analytics-decline">No thanks</button><button type="button" id="analytics-accept">Allow analytics</button></div>';
     document.body.appendChild(banner);
     document.getElementById('analytics-decline').addEventListener('click', function () { setChoice('rejected'); });
     document.getElementById('analytics-accept').addEventListener('click', function () { setChoice('accepted'); });
@@ -132,10 +132,20 @@
     else if (!choice) showChoice();
     var privacyButton = document.getElementById('analytics-preferences');
     if (privacyButton) privacyButton.addEventListener('click', function () { showChoice(); });
-    document.querySelectorAll('a[href*="play.google.com/store/apps/details"]').forEach(function (link) {
+    document.querySelectorAll('a[href]').forEach(function (link) {
+      var url;
+      try { url = new URL(link.href); } catch (_) { return; }
+      // Count download links, not App Store review links or unrelated external URLs.
+      var event = url.hostname === 'play.google.com' && url.pathname === '/store/apps/details' && url.searchParams.get('id') === 'com.wilko.myshoppinglists'
+        ? 'play_store_click'
+        : url.hostname === 'apps.apple.com' && /\/app\/(?:[^/]+\/)?id6838605319\/?$/.test(url.pathname) && url.searchParams.get('action') !== 'write-review'
+          ? 'app_store_click' : null;
+      if (!event) return;
       link.addEventListener('click', function () {
         if (getChoice() === 'accepted' && typeof window.gtag === 'function') {
-          window.gtag('event', 'play_store_click', { link_url: link.href, transport_type: 'beacon' });
+          // Do not send the full query string, fragment, invites, or other values.
+          var destination = event === 'play_store_click' ? url.origin + url.pathname + '?id=com.wilko.myshoppinglists' : url.origin + url.pathname;
+          window.gtag('event', event, { link_url: destination, transport_type: 'beacon' });
         }
       });
     });
