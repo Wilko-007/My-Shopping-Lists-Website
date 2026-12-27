@@ -202,6 +202,27 @@
 .premium-home .hero-pricing-note:hover strong,
 .premium-home .hero-pricing-note:focus-visible strong { text-decoration:underline; }
 .premium-home .hero-guide-links { display:flex; flex-wrap:wrap; gap:8px 20px; padding:2px 0; }
+
+.premium-home #premium .pricing-store-badge {
+  display: inline-flex;
+  height: 40px;
+  margin: 0 0 12px;
+  vertical-align: top;
+}
+.premium-home #premium .pricing-store-badge img {
+  display: block;
+  width: auto;
+  max-width: none;
+  height: 40px;
+}
+.premium-home #premium .pricing-store-badge.google-play-badge {
+  width: 135.4px;
+  overflow: hidden;
+}
+.premium-home #premium .pricing-store-badge.google-play-badge img {
+  height: 59.52px;
+  margin: -9.76px 0 0 -9.76px;
+}
 </style>
 <style>
 .calendar-news {padding-block:36px}
@@ -323,7 +344,7 @@
   </div>
   <div class="pricing">
     <article class="tier">
-      <p class="tier-label">GOOGLE PLAY</p>
+      <a class="pricing-store-badge google-play-badge" href="https://play.google.com/store/apps/details?id=com.wilko.myshoppinglists" target="_blank" rel="noopener noreferrer"><img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" alt="Get it on Google Play" width="646" height="250"></a>
       <h3>Android</h3>
       <p><strong>Free to download</strong></p>
       <p>Organise shopping, gifts and activities. The free version includes ads and up to 15 items per list.</p>
@@ -335,7 +356,7 @@
       <p><a class="text-link" href="https://play.google.com/store/apps/details?id=com.wilko.myshoppinglists" target="_blank" rel="noopener noreferrer">Get it on Google Play</a></p>
     </article>
     <article class="tier tier-featured">
-      <p class="tier-label">APPLE APP STORE</p>
+      <a class="pricing-store-badge app-store-badge" href="https://apps.apple.com/au/app/my-shopping-lists/id6838605319" target="_blank" rel="noopener noreferrer"><img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" alt="Download on the App Store" width="168" height="56"></a>
       <h3>iPhone</h3>
       <p><strong>Free to download</strong></p>
       <p>Organise shopping, gifts and activities with up to 15 items per list.</p>
