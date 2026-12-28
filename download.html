@@ -47,6 +47,77 @@
   var isChromeOS = /CrOS/i.test(ua) || hintedPlatform === 'Chrome OS';
   var ios = /iPhone|iPad|iPod/i.test(ua) || (platform === 'MacIntel' && touch > 1);
   var android = !isChromeOS && (/Android/i.test(ua) || hintedPlatform === 'Android');
+  // Forward only campaign labels, never account IDs, invite codes or arbitrary URL destinations.
+  var campaign = {};
+  var incoming = new URLSearchParams(location.search);
+  ['utm_source','utm_medium','utm_campaign','utm_content'].forEach(function (key) {
+    var value = incoming.get(key);
+    if (value && /^[a-zA-Z0-9_-]{1,80}$/.test(value)) campaign[key] = value;
+  });
+  // Respect the existing site's explicit analytics preference. Do not add a new tracker
+  // or prompt on the fast-download page, and never send analytics before acceptance.
+  var preference = null;
+  try {
+    preference = localStorage.getItem('msl_analytics_consent_v4');
+    if (preference !== 'accepted' && preference !== 'rejected') {
+      ['msl_analytics_consent_v3','msl_analytics_consent_v2','msl_analytics_consent_v1'].forEach(function (key) {
+        if (localStorage.getItem(key) === 'rejected') preference = 'rejected';
+      });
+    }
+  } catch (_) {}
+  var iosLink = document.getElementById('ios-store');
+  var androidLink = document.getElementById('android-store');
+  // Generic campaign labels are forwarded to Google Play's supported referrer
+  // parameter, but not when the visitor has opted out of analytics.
+  var campaignParams = new URLSearchParams(campaign);
+  if (preference !== 'rejected' && campaignParams.toString()) {
+    var playURL = new URL(androidLink.href);
+    playURL.searchParams.set('referrer', campaignParams.toString());
+    androidLink.href = playURL.href;
+  }
+  // Apple campaign attribution requires an App Store Connect-issued provider token.
+  // Until that is verified, preserve the canonical Apple destination.
+  var measurementId = 'G-M7FTCPVLHX';
+  var analyticsReady = preference === 'accepted' && !bot;
+  if (analyticsReady) {
+    window.dataLayer = window.dataLayer || [];
+    window.gtag = function () { window.dataLayer.push(arguments); };
+    window.gtag('js', new Date());
+    var cleanPage = location.origin + location.pathname + (campaignParams.toString() ? '?' + campaignParams.toString() : '');
+    window.gtag('config', measurementId, {send_page_view: false, page_location: cleanPage, page_referrer: ''});
+    var ga = document.createElement('script');
+    ga.async = true;
+    ga.src = 'https://www.googletagmanager.com/gtag/js?id=' + encodeURIComponent(measurementId);
+    document.head.appendChild(ga);
+  }
+  var navigating = false;
+  function reportStore(link, method, done) {
+    if (!analyticsReady || typeof window.gtag !== 'function') { if (done) done(); return; }
+    var isApple = link === iosLink;
+    var params = Object.assign({}, campaign, {
+      store_platform: isApple ? 'ios' : 'android',
+      redirect_method: method,
+      link_url: isApple ? 'https://apps.apple.com/app/id6838605319' : 'https://play.google.com/store/apps/details?id=com.wilko.myshoppinglists',
+      transport_type: 'beacon'
+    });
+    if (done) {
+      var finished = false;
+      var finish = function () { if (!finished) { finished = true; done(); } };
+      params.event_callback = finish;
+      params.event_timeout = 700;
+      setTimeout(finish, 750);
+    }
+    window.gtag('event', isApple ? 'app_store_click' : 'play_store_click', params);
+  }
+  [iosLink,androidLink].forEach(function (link) {
+    link.addEventListener('click', function (event) {
+      if (!analyticsReady || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey || event.button !== 0) return;
+      event.preventDefault();
+      if (navigating) return;
+      navigating = true;
+      reportStore(link, 'manual', function () { location.assign(link.href); });
+    });
+  });
   if (bot || isChromeOS || (!ios && !android)) {
     document.body.classList.add('desktop');
     return;
@@ -63,12 +134,17 @@
   status.textContent = 'Opening ' + (ios ? 'the App Store' : 'Google Play') + '\u2026';
   note.hidden = false;
   // Keep both manual store links visible if the browser blocks automatic navigation.
-  // No tracking SDK, cookies, third-party pixels or user-supplied URL destinations.
+  // For consenting visitors, allow a bounded interval for the store-click event.
   window.setTimeout(function () {
-    try { window.location.replace(link.href); }
-    catch (_) { status.textContent = 'Tap the button to open your app store.'; }
+    if (navigating) return;
+    navigating = true;
+    reportStore(link, 'automatic', function () {
+      try { window.location.replace(link.href); }
+      catch (_) { status.textContent = 'Tap the button to open your app store.'; }
+    });
   }, 150);
   window.setTimeout(function () {
+    navigating = false;
     status.textContent = 'Tap the button if your app store has not opened.';
   }, 2000);
 })();
