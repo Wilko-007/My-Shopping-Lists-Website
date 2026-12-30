@@ -1,0 +1,6 @@
+.site-languages { background: #faf6ed; border-bottom: 1px solid #dfd4b9; color: #123c2e; }
+.site-languages ul { display: flex; justify-content: center; flex-wrap: wrap; gap: 4px 8px; list-style: none; margin: 0 auto; padding: 7px 12px; }
+.site-languages a { display: inline-flex; align-items: center; min-height: 34px; padding: 2px 9px; border: 1px solid transparent; border-radius: 20px; color: #123c2e; font: 600 .875rem/1.35 system-ui, sans-serif; text-decoration: none; }
+.site-languages a:hover, .site-languages a:focus-visible { text-decoration: underline; }
+.site-languages a[aria-current="true"] { background: #e5eddf; border-color: #ccd9c7; }
+html[dir="rtl"] .hero-photo, html[dir="rtl"] .hero-store-badges { direction: ltr; }
